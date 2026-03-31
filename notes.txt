@@ -1,0 +1,16 @@
+System.out.println("\n----- for loop ----------\n");
+
+		for (int i = 0; i < empList.size() - 1; i++) {
+
+			System.out.println(empList.get(i));
+		}
+
+		System.out.println("\n----- for each loop ----------\n");
+
+		for (String e : empList) {
+			System.out.println(e);
+
+		}
+
+		System.out.println("\n----- lambda expression loop ----------\n");
+		empList.forEach(e -> System.out.println(e));
