@@ -13,7 +13,7 @@ public class SwitchCaseAssignments {
 //		Expected Output :
 //		The greatest﻿: 97
 //			
-		
+		//find greatest number
 		int a= 25, b=78, c=187, d=97;
 		int maxCase;
 		if(a>b && a>c && a>d) {
